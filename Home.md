@@ -1,1 +1,1 @@
-Welcome to the AppCenter wiki!
+App developers, please visit the [wiki for the AppCenter Dashboard](https://github.com/elementary/houston/wiki) (codename Houston).
